@@ -1,0 +1,259 @@
+Day1: 11-08.2025
+--------------------
+ C basic programming :
+-------------------------
+syntax:
+  header files 
+  main function 
+  datatypes
+  statements
+----------------------------
+Syntax 1:
+---------
+ #include<stdio.h>
+  int main()
+  {
+
+       // datatypes
+       // statements  (printf or scanf )
+
+     return 0;
+  }
+-------------------------------------
+C input and output function or statements:
+-------------------------------------------
+1) printf(): To display the output .
+
+   ex -1:  printf(" Welcome to C programming ");
+   ex- 2:  printf( " Welcome to c Programming \n ");
+
+    Note : \n is a  newline 
+-----------------------------------------------------------
+ps-1 : Write a c program to display the message
+        " Welcome to C programming " 
+
+   #include<stdio.h>
+   int main()
+   {  
+       printf(" Welcome to C programming ");
+       return 0;
+   }
+----------------------------------------------------------
+ps-2 : Write a c program to display your-biodata.
+
+        (ex :  My name is 
+               My father names is
+               My mother names is
+               My brother name is
+               My sister name is    )
+            write 5 printf statements
+--------------------------------------------
+ps-3  Write a c code for below output:
+
+************** Btech-Subjects***********
+ 1. PSTC
+ 2. LSE
+ 3. DTI
+ 4. BEECs
+ 5. DSD
+ 6. DM
+ 7. Ikvs
+ 8. Sports
+ 9. Hobby
+ 10. Library
+ ---------------------END------------------------
+
+ps-4  Write a c code for below output:
+         1
+         1 2 
+         1 2 3 
+         1 2 3 4 
+         1 2 3 4 5
+-----------------------------------------
+ps-5  Write a c code for below output:
+        *
+        * *
+        * * *
+        * * * *
+        * * * * * 
+----------------------------------------------
+ps-1 : Write a c program to read  the value of a is 10 and 
+     to display the a value is 10.
+ps-2 : Write a c program sum of two numbers.
+
+ps-3 : Write a c program multiplication of three numbers.
+
+ps-4 : Write a c program division of two numbers.
+
+ps-5  :  Write a c program area of circle.
+
+ps-6 : Write a c program to calculate the Simple Interest.
+---------------------------------------------------------
+
+      note:  int a,b,c;
+             pf-----enter a value
+             sf--- %d  &a
+             pf-- enter  b value
+             sf ---%d    &b
+             c=a+b
+             pf -- the sum of two numbers %d -- sum
+--------------------------------------
+
+
+   
+  
+   note : 10 number 
+          decimal number
+
+          int a;   // int is a data type 
+                       // a is a variable or alphabet
+                       // 10 is decimal number
+----------------------------------------------------------
+   source code:
+   ------------ 
+  #include<stdio.h>
+  int main()
+  {
+    int a;  
+    printf("enter the a value \n");
+    scanf("%d",&a);
+    printf("The a value is %d ",a);
+    return 0;
+}
+-----------------------------------------------
+  
+
+2) scanf():  To read the values to the keyboard
+-----------
+In C, scanf() is a function is used to read data from stdin (standard input stream i.e. usually keyboard) and stores the result into the given arguments. 
+
+ It is defined in the <stdio.h> header file.
+
+   syntax :  scanf(" format specifier " read the values);
+
+  ex :  scanf("%d",&a);
+--------------------------
+Note : C data types :
+---------------------
+     1) int :  its store the 2 or 4 bytes of information.  
+                 The format specifiers of int is "%d"
+___________________________________________________________
+ps-7 Write a c program sum of two numbers.
+
+    note :  enter a value
+             read a value
+             enter b value
+              read b value
+              c=a+b
+              print c
+---------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+12-08-2025
+-----------
+
+1) Algorithm & Flowchart to find Area and Perimeter of Square
+
+
+
+
+Algorithm
+Step-1 Start
+Step-2 Input Side Length of Square say L
+Step-3 Area = L x L
+Step-4 PERIMETER = 4 x L
+Step-5 Display AREA, PERIMETER
+Step-6 Stop
+
+-----------------------------------------------------------------------------
+
+
+2)  Algorithm & Flowchart to find Area and Perimeter of Rectangle
+
+ Step-1 Start
+Step-2 Input Side Length & Breadth say L, B
+Step-3 Area = L x B
+Step-4 PERIMETER = 2 x ( L + B)
+Step-5 Display AREA, PERIMETER
+Step-6 Stop
+---------------------------------------------------------------
+
+
+3)  Algorithm & Flowchart to find Area and Perimeter of Circle
+
+
+Step-1 Start
+Step-2 Input Radius of Circle say R
+Step-3 Area = 22.0/7.0 x R x R
+Step-4 PERIMETER = 2 x 22.0/7.0 x R
+Step-5 Display AREA, PERIMETER
+Step-6 Stop
+
+---------------------------------------------------
+
+4)  Algorithm & Flowchart to find Compound Interest 
+
+ Algorithm
+Step-1 Start
+Step-2 Input value of P, N, R C
+Step-3 CI = P(1+R/100)N-P
+Step-4 Display CI
+Step-6 Stop
+
+---------------------------------------------------------
+
+5)  Algorithm & Flowchart to Swap Two Numbers using Temporary Variable
+
+Step-1 Start
+Step-2 Input Two Numbers Say NUM1,NUM2
+Step-3 Display Before Swap Values NUM1, NUM2
+Step-4 TEMP = NUM1
+Step-5 NUM1 = NUM2
+Step-6 NUM2 = NUM1
+Step-7 Display After Swap Values NUM1,NUM
+Step-8 Stop
+
+---------------------------------------------------------------------------
+
+6) Algorithm & Flowchart to Swap Two Numbers without using temporary
+variable
+
+
+Step-1 Start
+Step-2 Input Two Numbers Say A,B
+Step-3 Display Before Swap Values A, B
+Step-4 A = A + B
+Step-5 B = A - B
+Step-6 A = A - B
+Step-7 Display After Swap Values A, B
+Step-8 Stop
+-----------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+ 
+        
