@@ -1,13 +1,4 @@
-Day1: 11-08.2025
---------------------
- C basic programming :
--------------------------
-syntax:
-  header files 
-  main function 
-  datatypes
-  statements
-----------------------------
+
 Syntax 1:
 ---------
  #include<stdio.h>
@@ -256,4 +247,5 @@ Step-8 Stop
 
 
  
+
         
